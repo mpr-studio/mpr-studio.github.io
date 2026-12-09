@@ -759,8 +759,78 @@
  ],
  "profitable-thing-other-thing": [
   {
-   "text": "These precedents explore how highly profitable and desirable commercial activities can support other forms of cultural and social production. They position commercial success as an economic engine for enterprises that prioritize social and cultural value beyond profit. In Los Angeles, Community Goods leverages celebrity culture, virality, and social networks to create an ultra trendy café that supports ARCHITECTURE, a quieter archival bookstore dedicated to rare publications, exhibitions, and cultural gatherings. In New York, Gourmega connects an exclusive, high-end dining experience to Rethink Food’s nonprofit infrastructure, using luxury consumption to support community food production and distribution. Both models also reveal an inherent contradiction that the virality, exclusivity, and desirability that generate revenue can simultaneously create spaces that feel culturally or financially inaccessible to the communities they serve. This raises questions on who feels welcome to these spaces, who participates in their cultural production, and whether the communities that benefit from these initiatives are also able to occupy them. Despite this tension, these precedents demonstrate how the economic intensity of one activity can sustain another, creating opportunities for cultural production, experimentation, and community engagement.",
-   "images": []
+   "text": "These precedents explore how highly profitable and desirable commercial activities can support other forms of cultural and social production. They position commercial success as an economic engine for enterprises that prioritize social and cultural value beyond profit.",
+   "images": [
+    {
+     "src": "/images/vignettes/rhoda-1.jpg",
+     "w": 1051,
+     "h": 699,
+     "alt": "A crowd outside Community Goods in Los Angeles, waiting in line and sitting on wooden benches along the café's front windows",
+     "pie": ""
+    }
+   ]
+  },
+  {
+   "text": "In Los Angeles, Community Goods leverages celebrity culture, virality, and social networks to create an ultra trendy café that supports ARCHITECTURE, a quieter archival bookstore dedicated to rare publications, exhibitions, and cultural gatherings.",
+   "images": [
+    {
+     "src": "/images/vignettes/rhoda-3.jpg",
+     "w": 718,
+     "h": 999,
+     "alt": "Inside ARCHITECTURE: floor-to-ceiling wooden bookshelves along a narrow room, with two visitors browsing",
+     "pie": ""
+    },
+    {
+     "src": "/images/vignettes/rhoda-2.jpg",
+     "w": 900,
+     "h": 951,
+     "alt": "Rare architecture books laid out on a wooden table at ARCHITECTURE, with more on a wall rack behind",
+     "pie": ""
+    }
+   ]
+  },
+  {
+   "text": "In New York, Gourmega connects an exclusive, high-end dining experience to Rethink Food’s nonprofit infrastructure, using luxury consumption to support community food production and distribution.",
+   "images": [
+    {
+     "src": "/images/vignettes/rhoda-5.jpg",
+     "w": 1924,
+     "h": 1032,
+     "alt": "Gourmega's dining room: dark round tables and curved chairs under a circular opening, in warm low light",
+     "pie": ""
+    }
+   ]
+  },
+  {
+   "text": "Both models also reveal an inherent contradiction that the virality, exclusivity, and desirability that generate revenue can simultaneously create spaces that feel culturally or financially inaccessible to the communities they serve. This raises questions on who feels welcome to these spaces, who participates in their cultural production, and whether the communities that benefit from these initiatives are also able to occupy them.",
+   "images": [
+    {
+     "src": "/images/vignettes/rhoda-4.jpg",
+     "w": 704,
+     "h": 940,
+     "alt": "Two celebrities walking out of Community Goods holding iced coffees, with people photographing them",
+     "pie": ""
+    }
+   ]
+  },
+  {
+   "text": "Despite this tension, these precedents demonstrate how the economic intensity of one activity can sustain another, creating opportunities for cultural production, experimentation, and community engagement.",
+   "images": [
+    {
+     "src": "/images/vignettes/rhoda-6.jpg",
+     "w": 984,
+     "h": 968,
+     "alt": "A Rethink Food worker loading green food-distribution crates in front of a Rethink truck",
+     "pie": ""
+    },
+    {
+     "src": "/images/vignettes/rhoda-7.jpg",
+     "w": 1060,
+     "h": 1068,
+     "alt": "A cook stirring a large steaming pot in Rethink Food's community kitchen",
+     "pie": ""
+    }
+   ]
   }
  ],
  "elastic-on-demand-architecture+different-scales-shared-adaptability": [

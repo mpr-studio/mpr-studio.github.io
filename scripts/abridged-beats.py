@@ -25,7 +25,7 @@ BEATS = {
     "re-branding-space-nyc": [(0, ["matt-11.jpg"]), (2, ["matt-13.jpg"]), (3, ["matt-12.jpg"]), (4, ["matt-14.jpg"]), (6, ["matt-13.jpg"]), (7, ["matt-15.jpg"])],
     "80-wooster-street": [(0, ["jay-03.jpg"]), (1, ["jay-13.jpg"]), (2, ["jay-14.jpg"]), (3, ["jay-15.jpg"]), (4, ["jay-12.jpg"]), (5, ["jay-23.png"]), (6, ["jay-19.jpg"]), (8, ["jay-05.jpg"])],
     "making-value-losing-space": [(0, ["julia-9.jpg"]), (2, ["julia-8.jpg"]), (4, ["julia-10.jpg"]), (5, ["julia-12.jpg"]), (13, ["julia-11.jpg"]), (18, ["julia-7.jpg"])],
-    "profitable-thing-other-thing": [(0, [])],
+    "profitable-thing-other-thing": [(0, ["rhoda-1.jpg"]), (2, ["rhoda-3.jpg", "rhoda-2.jpg"]), (3, ["rhoda-5.jpg"]), (4, ["rhoda-4.jpg"]), (6, ["rhoda-6.jpg", "rhoda-7.jpg"])],
     "elastic-on-demand-architecture+different-scales-shared-adaptability": [(0, ["lewis-20.jpg", "lewis-19.jpg"]), (2, ["lewis-09.png"]), (5, ["lewis-11.png", "lewis-10.png"]), (7, ["lewis-12.png"]), (9, ["lewis-05.jpg"]), (10, ["lewis-01.png"]), (11, ["lewis-07.jpg"]), (13, ["lewis-17.jpg", "lewis-18.jpg"]), (16, ["lewis-02.jpg", "lewis-03.jpg"])],
     "not-not-a-gallery": [(0, ["kaela-19.jpg"]), (2, ["kaela-01.png", "kaela-02.png", "kaela-03.png"]), (4, ["kaela-04.jpg"]), (5, ["kaela-09.jpg", "kaela-10.jpg"]), (6, ["kaela-08.jpg", "kaela-11.jpg"])],
     "funding-radio-across-scales": [(0, ["kaela-rhoda-6.png"]), (1, ["kaela-rhoda-1.jpg"]), (2, ["kaela-rhoda-2.jpg"]), (3, ["kaela-rhoda-3.jpg"]), (4, ["kaela-rhoda-4.jpg"]), (6, ["kaela-rhoda-5.jpg"]), (7, ["kaela-rhoda-1.jpg", "kaela-rhoda-2.jpg", "kaela-rhoda-3.jpg"])],
