@@ -258,7 +258,16 @@ const subtitles = (t: string) => pack(t.split(/(?<=[.!?”"])\s+(?=[A-Z“"])/).
       const on = tv!.classList.toggle("text");
       localStorage.setItem("mpr-presentation-text", on ? "1" : "0");
     }
+    // Opening the presentation loads and decodes every image at once, so none is still loading when its slide comes up.
+    let preloaded = false;
+    function preload() {
+      if (preloaded) return; preloaded = true;
+      tv!.querySelectorAll<HTMLImageElement>("img[data-src]").forEach((im) => {
+        im.decoding = "sync"; im.src = im.dataset.src!; im.removeAttribute("data-src"); im.decode?.().catch(() => {});
+      });
+    }
     function show(n = at) {
+      preload();
       tv!.hidden = false; document.documentElement.style.overflow = "hidden"; go(n);
       tv!.requestFullscreen?.().catch(() => {});
     }
@@ -294,6 +303,8 @@ const subtitles = (t: string) => pack(t.split(/(?<=[.!?”"])\s+(?=[A-Z“"])/).
       else if (act === "exit") hide();
       else if (!(e.target as HTMLElement).closest(".tv-passage")) step(e.clientX > innerWidth / 3 ? 1 : -1);
     });
+    // The images also start loading once the page itself is done, so they are ready before the presentation opens.
+    if (document.readyState === "complete") setTimeout(preload, 500); else addEventListener("load", () => setTimeout(preload, 500), { once: true });
     const m = location.hash.match(/^#presentation(?:\/(\d+))?$/);
     if (m) show(Number(m[1] ?? 0));
   }
