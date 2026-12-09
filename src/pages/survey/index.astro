@@ -33,7 +33,7 @@ const pieces = objs.reduce((s, o) => s + (Number(o.f.Quantity) > 0 ? Number(o.f.
   <summary>Preexisting space survey (photographs)</summary>
   {photos.length ? (
     <div class="galeria album">{photos.map((p: any) => (
-      <button type="button" data-zoom={p.src} data-pie={p.by} style={`--r: ${(p.w / p.h).toFixed(3)}`} aria-label="Enlarge photograph"><img src={p.sm ?? p.src} alt="" width={p.w} height={p.h} loading="lazy" /></button>
+      <button type="button" data-zoom={p.src} style={`--r: ${(p.w / p.h).toFixed(3)}`} aria-label="Enlarge photograph"><img src={p.sm ?? p.src} alt="" width={p.w} height={p.h} loading="lazy" /></button>
     ))}</div>
   ) : <p class="empty">The students’ photographs go here once they are in the Drive folder Survey › Site Photos.</p>}
 </details>
@@ -42,7 +42,7 @@ const pieces = objs.reduce((s, o) => s + (Number(o.f.Quantity) > 0 ? Number(o.f.
 <details class="entry">
   <summary>Preexisting space survey (videos)</summary>
   <div class="album videos">{videos.map((v: any) => (
-    <figure><video src={v.src} poster={v.poster} controls preload="none" playsinline width={v.w} height={v.h}></video>{v.by && <figcaption>{v.by}</figcaption>}</figure>
+    <figure><video src={v.src} poster={v.poster} controls preload="none" playsinline width={v.w} height={v.h}></video></figure>
   ))}</div>
 </details>
 )}
