@@ -1,0 +1,301 @@
+---
+// The abridged precedents report: one short text per vignette (30 to 60
+// seconds read out loud), from the "Final Review Texts" doc, read at the final
+// review as a radio piece. Each text is cut into beats, each with the images
+// from the student's final vignette that go with that passage
+// (src/data/abridged-beats.json, made by scripts/abridged-beats.py). The page
+// shows each passage with its images in the margin; presentation mode is the
+// screen behind the readers: one beat at a time, advanced by hand, with the
+// passage being read in a panel that can be turned on and off.
+import Base from "../../layouts/Base.astro";
+import data from "../../data/abridged.json";
+import beatsData from "../../data/abridged-beats.json";
+import { vignettes, vignetteUrl, and } from "../../lib/broadcasts";
+
+type Img = { src: string; w: number; h: number; alt: string; pie: string };
+type Beat = { text: string; images: Img[]; quote?: string }; // quote: shown instead of images, not read
+const allBeats = beatsData as Record<string, Beat[]>;
+
+const vs = await vignettes();
+const byId = Object.fromEntries(vs.map((v) => [v.id, v]));
+const WPS = 2.5; // words a second, read out loud
+const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
+const items = data.map((it, i) => {
+  const vv = it.vignettes.map((id) => byId[id]);
+  const authors = and([...new Set(vv.flatMap((v) => v.data.authors))]);
+  const beats = allBeats[it.vignettes.join("+")] ?? [{ text: it.paragraphs.join(" "), images: [] }];
+  return { ...it, i, vv, authors, beats, seconds: Math.round(words(it.paragraphs.join(" ")) / WPS) };
+});
+const themes = [...new Set(items.map((it) => it.number))].map((n) => ({ n, theme: items.find((it) => it.number === n)!.theme, list: items.filter((it) => it.number === n) }));
+const total = items.reduce((s, it) => s + it.seconds, 0);
+// In presentation mode the text runs as subtitles: each passage cut into pieces of at most two lines,
+// at the ends of sentences, or at a comma, semicolon or colon when a sentence is too long; each piece is
+// a slide, and the passage's images stay on screen under the changing text.
+const MAX = 150; // characters, about two lines at the subtitle's size and width
+function pack(parts: string[], sep = " ") {
+  const out: string[] = [];
+  for (const x of parts) {
+    if (out.length && (out[out.length - 1] + sep + x).length <= MAX) out[out.length - 1] += sep + x;
+    else out.push(x);
+  }
+  return out;
+}
+// A long sentence is cut into as few pieces as fit, as even as its clauses (or, failing those, its words)
+// allow, so no piece is a stub like "and community engagement."
+function even(parts: string[]): string[] | null {
+  const total = parts.join(" ").length;
+  for (let n = Math.ceil(total / MAX); n <= parts.length; n++) {
+    // best[i][k]: the smallest possible longest piece, splitting parts[0..i) into k pieces
+    const len = (i: number, j: number) => parts.slice(i, j).join(" ").length;
+    const best: number[][] = Array.from({ length: parts.length + 1 }, () => Array(n + 1).fill(Infinity));
+    const from: number[][] = Array.from({ length: parts.length + 1 }, () => Array(n + 1).fill(0));
+    best[0][0] = 0;
+    for (let i = 1; i <= parts.length; i++) for (let k = 1; k <= n; k++) for (let j = k - 1; j < i; j++) {
+      const v = Math.max(best[j][k - 1], len(j, i));
+      if (v < best[i][k]) { best[i][k] = v; from[i][k] = j; }
+    }
+    if (best[parts.length][n] <= MAX) {
+      const out: string[] = [];
+      for (let i = parts.length, k = n; k > 0; k--) { const j = from[i][k]; out.unshift(parts.slice(j, i).join(" ")); i = j; }
+      return out;
+    }
+  }
+  return null;
+}
+function cut(sentence: string): string[] {
+  if (sentence.length <= MAX) return [sentence];
+  return even(sentence.split(/(?<=[,;:—])\s+/)) ?? even(sentence.split(" "))!;
+}
+const subtitles = (t: string) => pack(t.split(/(?<=[.!?”"])\s+(?=[A-Z“"])/).flatMap(cut));
+---
+<Base title="Abridged precedents report">
+<article class="texto">
+<h1>Abridged precedents report</h1>
+<p>The precedents report in short: one text per vignette, 30 to 60 seconds read out loud, {items.length} in all, about {Math.round(total / 60)} minutes. The students read them one after another at the final review on December 9, 2026, as a radio piece, with these images behind them.</p>
+<p><button id="tv-open" class="tv-open" type="button">Presentation mode</button></p>
+
+{themes.map(({ n, theme, list }) => (
+  <Fragment>
+    <h2>{n}. {theme}</h2>
+    {list.map((it) => (
+      <section class="abr-text">
+        <h3 class="abr-title">{it.title}</h3>
+        <p>By {it.authors}. {it.vv.length > 1 ? "Full texts" : "Full text"}: {it.vv.map((v, k) => <Fragment>{k > 0 && (k === it.vv.length - 1 ? " and " : ", ")}<a href={vignetteUrl(v)}>{v.data.title.replace(/^"|"$/g, "")}</a></Fragment>)}.</p>
+        <div class="galeria abr-beats">
+          {it.beats.map((b) => (
+            <div class="abr-beat">
+              <p>{b.text}</p>
+              {b.quote && <div class="abr-imgs"><blockquote class="abr-quote"><p>{b.quote}</p></blockquote></div>}
+              {b.images.length > 0 && (
+                <div class="abr-imgs">
+                  {b.images.map((im) => (
+                    <button type="button" data-zoom={im.src} data-pie={im.pie || undefined} aria-label={`Enlarge: ${im.alt || im.pie || "image"}`} style={`--r: ${(im.w / im.h).toFixed(3)}`}>
+                      <img src={im.src} alt={im.alt} width={im.w} height={im.h} loading="lazy" />
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+  </Fragment>
+))}
+</article>
+
+<div id="tv" hidden>
+  <section class="tv-slide tv-card" data-n="0">
+    <div class="tv-stage"><div class="tv-cover">
+      <p class="tv-big">Abridged precedents report</p>
+      <p>Montez Press Radio Studio, Cornell University, fall 2026</p>
+    </div></div>
+  </section>
+  {items.map((it) => it.beats.map((b, k) => subtitles(b.text).map((line) => (
+    <section class={`tv-slide ${b.images.length ? "" : b.quote ? "tv-quote" : "tv-card"}`} data-beat={`${it.i}-${k}`}>
+      <div class="tv-stage">
+        {b.images.length > 0 && <div class="tv-imgs">{b.images.map((im) => <img data-src={im.src} alt={im.alt} style={`--r: ${(im.w / im.h).toFixed(3)}; --w: ${im.w}px; --h: ${im.h}px`} />)}</div>}
+        {b.quote && <blockquote>{b.quote}</blockquote>}
+        {!b.images.length && !b.quote && <p class="tv-big">{it.title}</p>}
+      </div>
+      <div class="tv-passage"><p>{line}</p></div>
+      <footer class="tv-caption">
+        <p><span class="tv-title">{it.title}</span><br />{it.authors}</p>
+        <p class="tv-meta">{it.number}. {it.theme}<br />{it.i + 1} / {items.length}{it.beats.length > 1 && <span class="tv-dots">{it.beats.map((_, j) => <i class={j === k ? "on" : ""} />)}</span>}</p>
+      </footer>
+    </section>
+  ))))}
+  <div class="tv-menu" hidden>
+    <p class="tv-menu-head">Abridged precedents report<span>{items.length} texts, about {Math.round(total / 60)} minutes</span></p>
+    <div class="tv-menu-cols">
+      {themes.map(({ n, theme, list }) => (
+        <section>
+          <h3>{n}. {theme}</h3>
+          <ol>{list.map((it) => (
+            <li><button type="button" data-item={it.i}><span>{it.title}</span> <span class="tv-menu-by">{it.authors}, {it.seconds < 60 ? `${it.seconds} s` : `${Math.floor(it.seconds / 60)}:${String(it.seconds % 60).padStart(2, "0")}`}</span></button></li>
+          ))}</ol>
+        </section>
+      ))}
+    </div>
+  </div>
+  <nav class="tv-controls" aria-label="Presentation">
+    <button type="button" data-act="prev" aria-label="Previous">←</button>
+    <button type="button" data-act="next" aria-label="Next">→</button>
+    <button type="button" data-act="text">Text</button>
+    <button type="button" data-act="menu">Menu</button>
+    <button type="button" data-act="exit">Exit</button>
+  </nav>
+</div>
+</Base>
+
+<style>
+  .abr-title { font-size: 1.6em; line-height: 1.1; letter-spacing: -0.01em; margin: 0 0 .4em; }
+  .abr-text { margin-bottom: 4rem; }
+  /* Each passage with its images: below a wide screen the images come first, like slides;
+     on a wide screen the passage sits in the column and its images beside it, in the margin. */
+  .abr-beats { display: block; }
+  .abr-beat { display: flex; flex-direction: column-reverse; margin: 0 0 1.4em; }
+  .abr-beat > p { margin-top: .6em; margin-bottom: 0; }
+  .abr-quote { margin: 0; padding: .1em 0 .1em .8em; border-left: 1px solid; font-size: .85em; }
+  .abr-quote p { margin: 0; }
+  .abr-imgs { display: flex; gap: .25em; align-items: flex-start; }
+  .abr-imgs button { flex: var(--r) 1 0; min-width: 0; padding: 0; border: 0; background: none; cursor: zoom-in; }
+  .abr-imgs img { display: block; width: 100%; height: auto; max-height: 60vh; object-fit: contain; object-position: left top; }
+  @media (min-width: 80rem) {
+    .abr-beats { width: calc(100% + var(--spacing-margen) + var(--spacing-hueco)); }
+    .abr-beat { display: grid; grid-template-columns: minmax(0, 1fr) var(--spacing-margen); gap: var(--spacing-hueco); align-items: start; }
+    .abr-beat > p { margin-top: 0; }
+    .abr-imgs { flex-direction: column; gap: .4em; padding-top: .3em; }
+    .abr-imgs button { flex: none; width: 100%; }
+    .abr-imgs img { max-height: 12em; width: auto; max-width: 100%; }
+  }
+  .tv-open { font: inherit; padding: .2em .7em; border: 1px solid; background: white; cursor: pointer; }
+
+  #tv { position: fixed; inset: 0; z-index: 2147483647; background: white; color: black; font-size: 1.6vw; line-height: 1.2; cursor: none; }
+  #tv[hidden] { display: none; }
+  #tv.awake { cursor: default; }
+  .tv-slide { position: absolute; inset: 0; display: grid; grid-template: "stage" 1fr "caption" auto / 1fr; gap: 0 2.5vw; padding: 2.5vw 3vw 2vw; visibility: hidden; }
+  .tv-slide.on { visibility: visible; }
+  #tv.text .tv-slide { grid-template: "stage" 1fr "passage" auto "caption" auto / 1fr; }
+  .tv-stage { grid-area: stage; position: relative; min-height: 0; display: flex; align-items: center; justify-content: center; }
+  /* The images sit a little inside the stage, and never larger than their own pixels, so they stay sharp. */
+  .tv-imgs { display: flex; gap: 1vw; width: 86%; height: 86%; align-items: center; justify-content: center; }
+  .tv-imgs img { flex: var(--r) 1 0; min-width: 0; height: auto; max-width: min(100%, var(--w)); max-height: min(100%, var(--h)); object-fit: contain; }
+  .tv-quote blockquote { margin: 0; max-width: 30em; font-size: 2em; line-height: 1.2; letter-spacing: -0.01em; }
+  .tv-passage { grid-area: passage; display: none; justify-self: center; text-align: center; max-width: 46em; height: 2.4em; margin-top: 1.2vw; }
+  .tv-passage p { margin: 0; line-height: 1.2; }
+  #tv.text .tv-passage { display: block; }
+  .tv-caption { grid-area: caption; display: flex; justify-content: space-between; align-items: end; gap: 2em; padding-top: 1.2vw; }
+  .tv-caption p { margin: 0; }
+  .tv-meta { text-align: right; white-space: nowrap; }
+  .tv-dots { display: block; margin-top: .4em; }
+  .tv-dots i { display: inline-block; width: .45em; height: .45em; margin-left: .3em; border: 1px solid; border-radius: 50%; }
+  .tv-dots i.on { background: black; }
+  .tv-big { font-size: 2em; line-height: 1; letter-spacing: -0.03em; margin: 0 0 .3em; max-width: 14em; }
+  .tv-card .tv-stage { justify-content: flex-start; }
+  .tv-cover { align-self: end; }
+  .tv-controls { position: absolute; left: 50%; bottom: 1.2vw; transform: translateX(-50%); display: flex; gap: .4em; font-size: 14px; opacity: 0; transition: opacity .3s; }
+  #tv.awake .tv-controls { opacity: 1; }
+  /* The menu: every theme and its texts, on one screen; a click goes to the text's first slide. */
+  .tv-menu { position: absolute; inset: 0; z-index: 2; background: white; padding: 2.5vw 3vw; cursor: default; overflow: auto; }
+  .tv-menu[hidden] { display: none; }
+  .tv-menu-head { margin: 0 0 1.6em; display: flex; justify-content: space-between; }
+  .tv-menu-cols { columns: 3; column-gap: 3vw; }
+  .tv-menu section { break-inside: avoid; margin-bottom: 1.4em; }
+  .tv-menu h3 { font: inherit; margin: 0 0 .3em; color: #888; }
+  .tv-menu ol { list-style: none; margin: 0; padding: 0; }
+  .tv-menu button { font: inherit; line-height: 1.2; text-align: left; padding: .15em 0; border: 0; background: none; color: inherit; cursor: pointer; }
+  .tv-menu button:hover span:first-child, .tv-menu button.here span:first-child { text-decoration: underline; }
+  .tv-menu-by { color: #888; }
+  #tv.menu .tv-controls [data-act="menu"] { background: black; color: white; }
+  .tv-controls button { font: inherit; padding: .35em .9em; border: 1px solid; background: white; color: black; cursor: pointer; }
+  #tv.text .tv-controls [data-act="text"] { background: black; color: white; }
+</style>
+
+<script>
+  // Presentation mode, moved by hand: arrows, space, Enter, Page Up/Down
+  // (clickers), or a click on the right or left of the screen. T shows what is
+  // being read as subtitles: then every two lines is a step and the images stay
+  // while the text changes; without them each step is the next set of images.
+  // M opens a menu of every text. The slide number stays in the address, so a reload comes back to it.
+  function init() {
+    const tv = document.getElementById("tv"), open = document.getElementById("tv-open");
+    if (!tv || !open || tv.dataset.ready) return;
+    tv.dataset.ready = "1";
+    const slides = [...tv.querySelectorAll<HTMLElement>(".tv-slide")];
+    let at = 0, idle = 0;
+    tv.classList.toggle("text", localStorage.getItem("mpr-presentation-text") === "1");
+    // Images load only in presentation mode, two slides ahead: the page itself stays light.
+    const load = (s?: Element) => s?.querySelectorAll<HTMLImageElement>("img[data-src]").forEach((im) => { im.src = im.dataset.src!; im.removeAttribute("data-src"); });
+    // Without subtitles a step skips the slides that only change the text.
+    const beat = (k: number) => slides[k]?.dataset.beat;
+    function step(d: 1 | -1) {
+      if (tv!.classList.contains("text")) return go(at + d);
+      let k = at + d;
+      while (k > 0 && k < slides.length - 1 && beat(k) && beat(k) === beat(at)) k += d;
+      while (d < 0 && k > 0 && beat(k) && beat(k - 1) === beat(k)) k--; // to the first subtitle of that beat
+      go(k);
+    }
+    // The menu, and the first slide of each text (its slides are marked "<text>-<beat>").
+    const menu = tv.querySelector<HTMLElement>(".tv-menu")!;
+    const first = (i: number) => slides.findIndex((s) => s.dataset.beat?.startsWith(`${i}-`));
+    function toggleMenu(open = menu.hidden) {
+      menu.hidden = !open; tv!.classList.toggle("menu", open);
+      const here = slides[at]?.dataset.beat?.split("-")[0];
+      menu.querySelectorAll<HTMLElement>("[data-item]").forEach((b) => b.classList.toggle("here", b.dataset.item === here));
+    }
+    function go(n: number) {
+      at = Math.max(0, Math.min(slides.length - 1, n));
+      [0, 1, 2].forEach((d) => load(slides[at + d])); load(slides[at - 1]);
+      slides.forEach((s, k) => s.classList.toggle("on", k === at));
+      history.replaceState(null, "", `#presentation/${at}`);
+    }
+    function wake() {
+      tv!.classList.add("awake"); clearTimeout(idle);
+      idle = window.setTimeout(() => tv!.classList.remove("awake"), 2500);
+    }
+    function toggleText() {
+      const on = tv!.classList.toggle("text");
+      localStorage.setItem("mpr-presentation-text", on ? "1" : "0");
+    }
+    function show(n = at) {
+      tv!.hidden = false; document.documentElement.style.overflow = "hidden"; go(n);
+      tv!.requestFullscreen?.().catch(() => {});
+    }
+    function hide() {
+      tv!.hidden = true; document.documentElement.style.overflow = "";
+      history.replaceState(null, "", location.pathname);
+      if (document.fullscreenElement) document.exitFullscreen();
+    }
+    open.addEventListener("click", () => show());
+    document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement && !tv.hidden) hide(); });
+    document.addEventListener("keydown", (e) => {
+      if (tv.hidden || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === "m" || e.key === "M") return toggleMenu();
+      if (!menu.hidden) { if (e.key === "Escape") toggleMenu(false); return; }
+      if (["ArrowRight", "PageDown", " ", "ArrowDown", "Enter"].includes(e.key)) { e.preventDefault(); step(1); }
+      else if (["ArrowLeft", "PageUp", "ArrowUp"].includes(e.key)) { e.preventDefault(); step(-1); }
+      else if (e.key === "Home") go(0);
+      else if (e.key === "End") go(slides.length - 1);
+      else if (e.key === "t" || e.key === "T") toggleText();
+      else if (e.key === "f") tv.requestFullscreen?.();
+      else if (e.key === "Escape") hide();
+    });
+    tv.addEventListener("mousemove", wake);
+    tv.addEventListener("click", (e) => {
+      const act = (e.target as HTMLElement).closest<HTMLElement>("[data-act]")?.dataset.act;
+      const item = (e.target as HTMLElement).closest<HTMLElement>("[data-item]")?.dataset.item;
+      if (item != null) { toggleMenu(false); return go(first(Number(item))); }
+      if (act === "menu") return toggleMenu();
+      if (!menu.hidden) return;
+      if (act === "next") step(1);
+      else if (act === "prev") step(-1);
+      else if (act === "text") toggleText();
+      else if (act === "exit") hide();
+      else if (!(e.target as HTMLElement).closest(".tv-passage")) step(e.clientX > innerWidth / 3 ? 1 : -1);
+    });
+    const m = location.hash.match(/^#presentation(?:\/(\d+))?$/);
+    if (m) show(Number(m[1] ?? 0));
+  }
+  document.addEventListener("astro:page-load", init);
+</script>
