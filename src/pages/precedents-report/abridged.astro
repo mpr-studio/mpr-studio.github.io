@@ -224,7 +224,7 @@ const subtitles = (t: string) => pack(t.split(/(?<=[.!?”"])\s+(?=[A-Z“"])/).
     tv.dataset.ready = "1";
     const slides = [...tv.querySelectorAll<HTMLElement>(".tv-slide")];
     let at = 0, idle = 0;
-    tv.classList.toggle("text", localStorage.getItem("mpr-presentation-text") === "1");
+    tv.classList.toggle("text", localStorage.getItem("mpr-presentation-text") !== "0"); // on unless turned off
     // Images load only in presentation mode, two slides ahead: the page itself stays light.
     const load = (s?: Element) => s?.querySelectorAll<HTMLImageElement>("img[data-src]").forEach((im) => { im.src = im.dataset.src!; im.removeAttribute("data-src"); });
     // Without subtitles a step skips the slides that only change the text.
