@@ -10,7 +10,7 @@ const schedule = all.map(({ b, guests }) => ({ start: b.data.date.toISOString(),
 interface Props { title?: string }
 const { title } = Astro.props;
 const path = Astro.url.pathname;
-const section = path.startsWith("/radio") ? "radio" : path.startsWith("/precedents-report") ? "report" : path.startsWith("/course") ? "course" : "radio";
+const section = path.startsWith("/radio") ? "radio" : path.startsWith("/precedents-report") ? "report" : path.startsWith("/course") ? "course" : path.startsWith("/survey") ? "survey" : "radio";
 ---
 <!doctype html>
 <html lang="en">
@@ -34,7 +34,7 @@ const section = path.startsWith("/radio") ? "radio" : path.startsWith("/preceden
 
 <header>
 <a href="/">Montez Press Radio Studio</a>
-<nav><a href="/radio/" aria-current={section === "radio" ? "page" : undefined}>Radio</a> <a href="/precedents-report/" aria-current={section === "report" ? "page" : undefined}>Precedents report</a> <a href="/course/" aria-current={section === "course" ? "page" : undefined}>Course</a></nav>
+<nav><a href="/radio/" aria-current={section === "radio" ? "page" : undefined}>Radio</a> <a href="/precedents-report/" aria-current={section === "report" ? "page" : undefined}>Precedents report</a> <a href="/survey/" aria-current={section === "survey" ? "page" : undefined}>Survey</a> <a href="/course/" aria-current={section === "course" ? "page" : undefined}>Course</a></nav>
 </header>
 
 <main>

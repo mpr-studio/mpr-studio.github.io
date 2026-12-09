@@ -1,0 +1,1636 @@
+[
+ {
+  "fields": {
+   "Object": "Monitor",
+   "Brand": "KOORUI",
+   "Model": "24N1",
+   "Height": "17\"",
+   "Length": "7\"",
+   "Width": "21\"",
+   "Material": "Plastic",
+   "Finish": "Matte",
+   "Color": "Black",
+   "Quantity": "1",
+   "Scale": "1/2\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/01-photo.jpg",
+    "w": 2048,
+    "h": 2048
+   },
+   "pl": {
+    "src": "/images/inventory/01-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     426,
+     824,
+     1622,
+     1224
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/01-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     426,
+     554,
+     1622,
+     1494
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/01-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     824,
+     554,
+     1224,
+     1494
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Powered Loudspeaker",
+   "Brand": "QSC",
+   "Model": "K10.2",
+   "Height": "20 1/2\"",
+   "Length": "12\"",
+   "Width": "12\"",
+   "Material": "Plastic",
+   "Finish": "Textured matte",
+   "Color": "Black",
+   "Quantity": "2",
+   "Scale": "1/2\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/02-photo.jpg",
+    "w": 1881,
+    "h": 1881
+   },
+   "pl": {
+    "src": "/images/inventory/02-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     667,
+     688,
+     1381,
+     1359
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/02-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     666,
+     440,
+     1382,
+     1607
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/02-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     689,
+     441,
+     1360,
+     1607
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Bench",
+   "Brand": "Unknown",
+   "Model": "Unknown",
+   "Height": "18\"",
+   "Length": "11 1/2\"",
+   "Width": "78\"",
+   "Material": "Wood",
+   "Finish": "Worn wood",
+   "Color": "Dark brown",
+   "Quantity": "1",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/03-photo.jpg",
+    "w": 1764,
+    "h": 1764
+   },
+   "pl": {
+    "src": "/images/inventory/03-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     469,
+     937,
+     1579,
+     1111
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/03-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     470,
+     895,
+     1579,
+     1153
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/03-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     937,
+     895,
+     1111,
+     1153
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Small-parts Organizer",
+   "Brand": "Unknown",
+   "Model": "Unknown",
+   "Height": "10\"",
+   "Length": "6 1/2\"",
+   "Width": "20\"",
+   "Material": "Plastic",
+   "Finish": "Matte",
+   "Color": "Black",
+   "Quantity": "1",
+   "Scale": "1/2\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/04-photo.jpg",
+    "w": 1789,
+    "h": 1789
+   },
+   "pl": {
+    "src": "/images/inventory/04-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     454,
+     838,
+     1594,
+     1210
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/04-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     454,
+     738,
+     1594,
+     1310
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/04-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     838,
+     738,
+     1210,
+     1310
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Storage Basket",
+   "Brand": "Unknown",
+   "Model": "Unknown",
+   "Height": "5\"",
+   "Length": "13\"",
+   "Width": "11\"",
+   "Material": "Plastic",
+   "Finish": "Satin",
+   "Color": "White",
+   "Quantity": "4",
+   "Scale": "1/2\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/05-photo.jpg",
+    "w": 2048,
+    "h": 2048
+   },
+   "pl": {
+    "src": "/images/inventory/05-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     706,
+     650,
+     1342,
+     1398
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/05-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     707,
+     875,
+     1341,
+     1173
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/05-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     650,
+     875,
+     1398,
+     1173
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Storage Cabinet",
+   "Brand": "Unknown",
+   "Model": "Unknown",
+   "Height": "7’8”",
+   "Length": "6’-8”",
+   "Width": "1’-11 3/4”",
+   "Material": "Laminated board, metal",
+   "Finish": "Matte laminate",
+   "Color": "White",
+   "Quantity": "1",
+   "Scale": "1/32\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/06-photo.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   "pl": {
+    "src": "/images/inventory/06-pl.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     222,
+     490,
+     977,
+     722
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/06-fe.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     222,
+     179,
+     977,
+     1047
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/06-se.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     478,
+     166,
+     710,
+     1034
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Projector Remote Control",
+   "Brand": "VAVA",
+   "Model": "Remote for VA-LT002,",
+   "Height": "1/2”",
+   "Length": "6 1/4”",
+   "Width": "2”",
+   "Material": "Molded plastic, rubber",
+   "Finish": "Matte finish",
+   "Color": "White and gray",
+   "Quantity": "1",
+   "Scale": "1/2\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/07-photo.jpg",
+    "w": 1600,
+    "h": 1600
+   },
+   "pl": {
+    "src": "/images/inventory/07-pl.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     125,
+     455,
+     1075,
+     745
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/07-fe.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     125,
+     549,
+     1075,
+     639
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/07-se.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     455,
+     549,
+     745,
+     639
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Ultra-Short-Throw",
+   "Brand": "VAVA",
+   "Model": "VA-LT002, VAVA 4K",
+   "Height": "4 3/4”",
+   "Length": "1’8 3/4”",
+   "Width": "1’2 1/4”",
+   "Material": "Molded plastic, glass",
+   "Finish": "Matte finish",
+   "Color": "White and black",
+   "Quantity": "1",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/08-photo.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   "pl": {
+    "src": "/images/inventory/08-pl.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     206,
+     327,
+     994,
+     872
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/08-fe.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     206,
+     515,
+     994,
+     705
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/08-se.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     327,
+     515,
+     872,
+     705
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "DOCSIS 3.1 Voice Cable",
+   "Brand": "Technicolor",
+   "Model": "E31T2V1",
+   "Height": "2 1/4”",
+   "Length": "8 3/4”",
+   "Width": "6 3/4”",
+   "Material": "Molded plastic housing",
+   "Finish": "Matte textured",
+   "Color": "Dark gray",
+   "Quantity": "1",
+   "Scale": "1/4\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/09-photo.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   "pl": {
+    "src": "/images/inventory/09-pl.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     273,
+     347,
+     927,
+     853
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/09-fe.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     273,
+     509,
+     927,
+     691
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/09-se.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     347,
+     509,
+     853,
+     691
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Basketball Rim",
+   "Brand": "Unknown",
+   "Model": "19” Heavy-Duty",
+   "Height": "4 3/4”",
+   "Length": "3’-8 3/4”",
+   "Width": "4 3/4”",
+   "Material": "Steel, synthetic net",
+   "Finish": "Painted glossy coated",
+   "Color": "Red rim, white net",
+   "Quantity": "1",
+   "Scale": "1/16\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/10-photo.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   "pl": {
+    "src": "/images/inventory/10-pl.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     228,
+     130,
+     972,
+     972
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/10-fe.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     228,
+     282,
+     972,
+     1000
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/10-se.png",
+    "w": 1200,
+    "h": 1200,
+    "ink": [
+     161,
+     282,
+     1003,
+     1000
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Oven",
+   "Height": "67 1/2\"",
+   "Length": "30 1/8\"",
+   "Width": "35 1/2\"",
+   "Material": "Stainless Steel",
+   "Finish": "Brushed",
+   "Color": "Grey",
+   "Quantity": "1",
+   "Scale": "1/4\" = 1'"
+  },
+  "files": {
+   "pl": {
+    "src": "/images/inventory/11-pl.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     130,
+     123,
+     320,
+     346
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/11-fe.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     127,
+     13,
+     318,
+     439
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/11-se.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     111,
+     16,
+     334,
+     442
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Table",
+   "Height": "28 3/4\"",
+   "Length": "4'",
+   "Width": "4'",
+   "Material": "Plywood",
+   "Color": "Brown",
+   "Quantity": "1",
+   "Scale": "1/4\" = 1'"
+  },
+  "files": {
+   "pl": {
+    "src": "/images/inventory/12-pl.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     75,
+     74,
+     375,
+     376
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/12-fe.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     76,
+     133,
+     377,
+     320
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/12-se.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     73,
+     130,
+     374,
+     318
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Riso",
+   "Brand": "Riso",
+   "Model": "EZ 390 u",
+   "Height": "39 1/2\"",
+   "Length": "25\"",
+   "Width": "25\"",
+   "Material": "Plastic",
+   "Finish": "Matte",
+   "Color": "Toupe",
+   "Quantity": "1",
+   "Scale": "1/4\" = 1'"
+  },
+  "files": {
+   "pl": {
+    "src": "/images/inventory/13-pl.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     149,
+     144,
+     306,
+     304
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/13-fe.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     146,
+     106,
+     305,
+     354
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/13-se.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     146,
+     108,
+     304,
+     356
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Tripod",
+   "Height": "55\" (Extendable)",
+   "Length": "2\"",
+   "Width": "2\"",
+   "Material": "Aluminium",
+   "Finish": "Matte",
+   "Color": "Black",
+   "Quantity": "2",
+   "Scale": "1/4\" = 1'"
+  },
+  "files": {
+   "pl": {
+    "src": "/images/inventory/14-pl.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     166,
+     144,
+     285,
+     284
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/14-fe.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     166,
+     50,
+     284,
+     398
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/14-se.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     166,
+     46,
+     306,
+     393
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Fire Extinguisher",
+   "Height": "19\"",
+   "Length": "5\"",
+   "Width": "5\"",
+   "Material": "Metal, Plastic",
+   "Finish": "Glossy",
+   "Color": "Red",
+   "Quantity": "2",
+   "Scale": "1/2\" = 1'"
+  },
+  "files": {
+   "pl": {
+    "src": "/images/inventory/15-pl.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     172,
+     188,
+     278,
+     262
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/15-fe.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     169,
+     96,
+     285,
+     347
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/15-se.png",
+    "w": 450,
+    "h": 450,
+    "ink": [
+     192,
+     107,
+     264,
+     339
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Acoustic Walls Panels",
+   "Height": "48\"",
+   "Length": "2\"",
+   "Width": "24\"",
+   "Material": "Cloth",
+   "Finish": "Cloth",
+   "Color": "Grey",
+   "Quantity": "12",
+   "Scale": "1/2\" = 1'"
+  },
+  "files": {
+   "pl": {
+    "src": "/images/inventory/16-pl.png",
+    "w": 1024,
+    "h": 1024,
+    "ink": [
+     341,
+     497,
+     683,
+     527
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/16-fe.png",
+    "w": 1024,
+    "h": 1024,
+    "ink": [
+     341,
+     170,
+     683,
+     854
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/16-se.png",
+    "w": 384,
+    "h": 386,
+    "ink": [
+     186,
+     64,
+     198,
+     321
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Chair",
+   "Height": "36\"",
+   "Length": "16\"",
+   "Width": "19\"",
+   "Material": "Wood, Steel",
+   "Finish": "Gloss, Polish",
+   "Color": "Red, Silver",
+   "Quantity": "1",
+   "Scale": "1\"=1'"
+  },
+  "files": {
+   "pl": {
+    "src": "/images/inventory/17-pl.png",
+    "w": 1024,
+    "h": 1024,
+    "ink": [
+     194,
+     241,
+     788,
+     783
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/17-fe.png",
+    "w": 1024,
+    "h": 1024,
+    "ink": [
+     185,
+     51,
+     792,
+     944
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/17-se.png",
+    "w": 1024,
+    "h": 1024,
+    "ink": [
+     269,
+     64,
+     755,
+     956
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Couch",
+   "Height": "40\"",
+   "Length": "7' - 5\"",
+   "Material": "38\"",
+   "Finish": "Pleather",
+   "Color": "Grey",
+   "Quantity": "1",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/18-photo.jpg",
+    "w": 2048,
+    "h": 2048
+   },
+   "pl": {
+    "src": "/images/inventory/18-pl.png",
+    "w": 900,
+    "h": 900,
+    "ink": [
+     173,
+     327,
+     727,
+     574
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/18-fe.png",
+    "w": 900,
+    "h": 900,
+    "ink": [
+     173,
+     348,
+     727,
+     553
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/18-se.png",
+    "w": 900,
+    "h": 900,
+    "ink": [
+     333,
+     348,
+     567,
+     553
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Lamp",
+   "Height": "62 1/2\"",
+   "Length": "20\"",
+   "Width": "20\"",
+   "Material": "Wood, Steel",
+   "Finish": "Matte",
+   "Color": "Black, White",
+   "Quantity": "1",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/19-photo.jpg",
+    "w": 1379,
+    "h": 2048
+   },
+   "pl": {
+    "src": "/images/inventory/19-pl.png",
+    "w": 714,
+    "h": 700,
+    "ink": [
+     213,
+     221,
+     491,
+     499
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/19-fe.png",
+    "w": 836,
+    "h": 1080,
+    "ink": [
+     280,
+     158,
+     559,
+     1023
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/19-se.png",
+    "w": 836,
+    "h": 1080,
+    "ink": [
+     280,
+     158,
+     559,
+     1023
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Wire Chair",
+   "Height": "33\"",
+   "Length": "17\"",
+   "Width": "18\"",
+   "Material": "Metal",
+   "Finish": "Shiny",
+   "Color": "Silver",
+   "Scale": "1/4\"=1'"
+  },
+  "files": {
+   "pl": {
+    "src": "/images/inventory/20-pl.png",
+    "w": 440,
+    "h": 522,
+    "ink": [
+     45,
+     51,
+     385,
+     432
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/20-fe.png",
+    "w": 514,
+    "h": 660,
+    "ink": [
+     86,
+     32,
+     426,
+     616
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/20-se.png",
+    "w": 596,
+    "h": 674,
+    "ink": [
+     127,
+     23,
+     506,
+     608
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Side Table",
+   "Height": "22\"",
+   "Length": "17\"",
+   "Width": "24\"",
+   "Material": "Wood",
+   "Finish": "Smooth",
+   "Color": "Brown",
+   "Scale": "1/4\"=1'"
+  },
+  "files": {
+   "pl": {
+    "src": "/images/inventory/21-pl.png",
+    "w": 524,
+    "h": 476,
+    "ink": [
+     65,
+     87,
+     435,
+     366
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/21-fe.png",
+    "w": 550,
+    "h": 514,
+    "ink": [
+     100,
+     69,
+     470,
+     466
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/21-se.png",
+    "w": 508,
+    "h": 540,
+    "ink": [
+     120,
+     71,
+     399,
+     468
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Piano",
+   "Brand": "Steinway& Sons",
+   "Model": "Model D",
+   "Height": "40\"",
+   "Length": "107.75\"",
+   "Width": "61.25\"",
+   "Material": "Wood case",
+   "Finish": "High-polished",
+   "Color": "Black",
+   "Quantity": "1",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/22-photo.jpg",
+    "w": 1054,
+    "h": 1293
+   },
+   "pl": {
+    "src": "/images/inventory/22-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     610,
+     232,
+     1507,
+     1800
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/22-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     623,
+     679,
+     1520,
+     1804
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/22-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     210,
+     701,
+     1780,
+     1806
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Keyboard",
+   "Brand": "Aturia",
+   "Model": "MiniFreak",
+   "Height": "2.17\"",
+   "Length": "9.09\"",
+   "Width": "61.25\"",
+   "Material": "Molded polymer",
+   "Finish": "Matte",
+   "Color": "Black",
+   "Quantity": "1",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/23-photo.jpg",
+    "w": 1206,
+    "h": 1419
+   },
+   "pl": {
+    "src": "/images/inventory/23-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     624,
+     857,
+     1515,
+     1218
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/23-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     625,
+     1118,
+     1516,
+     1218
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/23-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     808,
+     1118,
+     1168,
+     1218
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Piano Bench",
+   "Brand": "Unknown",
+   "Model": "Unknown",
+   "Height": "20.7\"",
+   "Length": "29.9\"",
+   "Width": "15\"",
+   "Material": "Wood / fabric",
+   "Finish": "Painted",
+   "Color": "Black",
+   "Quantity": "1",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/24-photo.jpg",
+    "w": 1000,
+    "h": 886
+   },
+   "pl": {
+    "src": "/images/inventory/24-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     342,
+     809,
+     1678,
+     1481
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/24-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     403,
+     599,
+     1739,
+     1481
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/24-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     653,
+     599,
+     1325,
+     1481
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Media Console",
+   "Brand": "Unknown",
+   "Model": "Unknown",
+   "Height": "22\"",
+   "Width": "15\"",
+   "Material": "Wood",
+   "Finish": "Natural stain",
+   "Color": "Warm wood",
+   "Quantity": "1",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/25-photo.jpg",
+    "w": 1206,
+    "h": 1496
+   },
+   "pl": {
+    "src": "/images/inventory/25-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     873,
+     486,
+     1095,
+     1484
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/25-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     957,
+     475,
+     1200,
+     1474
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/25-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     940,
+     1262,
+     1181,
+     1485
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Pendant Light",
+   "Brand": "Unknown",
+   "Model": "Unknown",
+   "Height": "8.7\"",
+   "Length": "7.1\"",
+   "Width": "7.1\"",
+   "Material": "Metal / glass",
+   "Finish": "Enamled",
+   "Color": "White",
+   "Quantity": "1",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/26-photo.jpg",
+    "w": 1206,
+    "h": 1140
+   },
+   "pl": {
+    "src": "/images/inventory/26-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     792,
+     1228,
+     1266,
+     1702
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/26-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     775,
+     346,
+     1249,
+     1702
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/26-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     798,
+     346,
+     1271,
+     1702
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Stool",
+   "Brand": "Costway",
+   "Model": "Brentwood stool",
+   "Height": "18\"",
+   "Length": "16.5\"",
+   "Width": "16.5\"",
+   "Material": "Plywood",
+   "Finish": "Natural finish",
+   "Color": "Natural birch",
+   "Quantity": "8+",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/27-photo.jpg",
+    "w": 1206,
+    "h": 1473
+   },
+   "pl": {
+    "src": "/images/inventory/27-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     753,
+     898,
+     1289,
+     1433
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/27-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     629,
+     665,
+     1334,
+     1433
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/27-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     653,
+     665,
+     1357,
+     1433
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Powered Studio Monitor",
+   "Brand": "Yamaha",
+   "Model": "Hs5 White",
+   "Height": "11.2\"",
+   "Length": "8.7\"",
+   "Width": "6.7\"",
+   "Material": "MDF enclosure",
+   "Finish": "Painted",
+   "Color": "White",
+   "Quantity": "2",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/28-photo.jpg",
+    "w": 832,
+    "h": 1232
+   },
+   "pl": {
+    "src": "/images/inventory/28-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     716,
+     746,
+     1322,
+     1545
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/28-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     699,
+     534,
+     1305,
+     1545
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/28-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     624,
+     534,
+     1423,
+     1545
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "DJ Controller",
+   "Brand": "Pioneer",
+   "Model": "DDJ-FLX4",
+   "Height": "2.33\"",
+   "Length": "10.74\"",
+   "Width": "18.98\"",
+   "Material": "Molded plastic",
+   "Finish": "Matte",
+   "Color": "Black",
+   "Quantity": "1",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/29-photo.jpg",
+    "w": 1206,
+    "h": 1499
+   },
+   "pl": {
+    "src": "/images/inventory/29-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     312,
+     592,
+     1778,
+     1425
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/29-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     313,
+     1206,
+     1779,
+     1425
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/29-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     652,
+     1220,
+     1485,
+     1425
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Handheld Dynamic",
+   "Brand": "Shure",
+   "Model": "SM58S",
+   "Height": "6.38\"",
+   "Width": "2.1\"",
+   "Material": "Metal",
+   "Finish": "Enamel matte",
+   "Color": "Black",
+   "Quantity": "2",
+   "Scale": "1/8\" = 1"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/30-photo.jpg",
+    "w": 1206,
+    "h": 1438
+   },
+   "pl": {
+    "src": "/images/inventory/30-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     875,
+     1278,
+     1129,
+     1533
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/30-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     901,
+     740,
+     1156,
+     1534
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/30-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     897,
+     738,
+     1152,
+     1532
+    ]
+   }
+  }
+ },
+ {
+  "fields": {
+   "Object": "Waste / Recycling Bin",
+   "Brand": "Rubbermaid",
+   "Model": "Slim Jim 23g",
+   "Height": "30\"",
+   "Length": "22\"",
+   "Width": "11\"",
+   "Material": "Resin",
+   "Finish": "Textured plastic",
+   "Color": "Blue",
+   "Quantity": "1",
+   "Scale": "1/8\" = 1'"
+  },
+  "files": {
+   "photo": {
+    "src": "/images/inventory/31-photo.jpg",
+    "w": 1206,
+    "h": 1520
+   },
+   "pl": {
+    "src": "/images/inventory/31-pl.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     665,
+     1337,
+     1284,
+     1693
+    ]
+   },
+   "fe": {
+    "src": "/images/inventory/31-fe.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     665,
+     419,
+     1285,
+     1693
+    ]
+   },
+   "se": {
+    "src": "/images/inventory/31-se.png",
+    "w": 2048,
+    "h": 2048,
+    "ink": [
+     830,
+     419,
+     1257,
+     1693
+    ]
+   }
+  }
+ }
+]
